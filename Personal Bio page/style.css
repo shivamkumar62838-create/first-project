@@ -1,0 +1,159 @@
+
+/* Element Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef4ff;
+    color: #26354d;
+    line-height: 1.7;
+}
+
+/* ID Selector */
+#profile {
+    background-color: #17336b;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+#profile h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+#profile h2 {
+    color: #dbeafe;
+    font-size: 22px;
+}
+
+#profile p {
+    margin-top: 10px;
+}
+
+/* Main Content */
+main {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Class Selector */
+.card {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Section Headings */
+section h2 {
+    color: #2563eb;
+    font-size: 25px;
+    border-bottom: 2px solid #dbeafe;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+}
+
+/* Paragraph Selector */
+p {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+/* Highlight Class */
+.highlight {
+    background-color: #dbeafe;
+    color: #1d4ed8;
+    padding: 8px 14px;
+    margin: 5px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+/* Skills List */
+#skills ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+#skills li {
+    display: inline-block;
+    margin: 5px;
+}
+
+/* Other Lists */
+#goals ul {
+    padding-left: 25px;
+}
+
+#goals li {
+    margin-bottom: 8px;
+}
+
+/* Contact Section */
+#contact {
+    background-color: #17336b;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+#contact h2 {
+    color: white;
+    border-bottom: 2px solid #4566a2;
+    padding-bottom: 10px;
+}
+
+#contact a {
+    color: #93c5fd;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#contact a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    background-color: #0f2249;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    #profile h1 {
+        font-size: 30px;
+    }
+
+    #profile h2 {
+        font-size: 18px;
+    }
+
+    main {
+        margin: 15px auto;
+        padding: 12px;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    section h2 {
+        font-size: 22px;
+    }
+}

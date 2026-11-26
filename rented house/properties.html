@@ -1,0 +1,401 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore rental houses, apartments and villas with RentEase.">
+
+    <title>Properties | RentEase</title>
+
+    <!-- Home page ki existing CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Properties page ki CSS -->
+     <link rel="stylesheet" href="./css/properties.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                Rent<span>Ease</span><small>.</small>
+            </a>
+
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+            <label for="menu-toggle" class="menu-icon"
+                   aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="properties.html" class="nav-link active">Properties</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+
+
+<div class="nav-buttons">
+    <a href="login.html" class="login-btn">Log In</a>
+    <a href="signup.html" class="btn btn-primary">Sign Up</a>
+    <a href="#property-list" class="btn btn-primary">Find a Home</a>
+</div>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- PAGE HERO -->
+        <section class="properties-hero">
+            <div class="container properties-hero-content">
+
+                <div class="properties-hero-text">
+                    <span class="eyebrow">EXPLORE YOUR OPTIONS</span>
+
+                    <h1>Find a home that<br>
+                        feels like <span>yours.</span>
+                    </h1>
+
+                    <p>
+                        From cozy apartments to spacious family houses,
+                        discover rental spaces designed around your lifestyle.
+                    </p>
+
+                    <div class="properties-breadcrumb">
+                        <a href="index.html">Home</a>
+                        <span>/</span>
+                        <span>Properties</span>
+                    </div>
+                </div>
+
+                <div class="properties-hero-image">
+                    <img
+                        src="./image/Beautiful modern home interior.jpg"
+                        alt="Beautiful modern home interior">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SEARCH AND FILTERS -->
+        <section class="property-search-section">
+            <div class="container">
+
+                <div class="property-search-heading">
+                    <div>
+                        <h2>Explore rental homes</h2>
+                        <p>Choose a property that fits your needs.</p>
+                    </div>
+                </div>
+
+                <form class="property-filter" action="#property-list">
+
+                    <div class="filter-field">
+                        <label for="city">Location</label>
+                        <input type="text" id="city"
+                               placeholder="e.g. Patna, Ranchi">
+                    </div>
+
+                    <div class="filter-field">
+                        <label for="type">Property Type</label>
+                        <select id="type">
+                            <option value="">All properties</option>
+                            <option>Apartment</option>
+                            <option>Independent House</option>
+                            <option>Villa</option>
+                            <option>Studio</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-field">
+                        <label for="price">Monthly Budget</label>
+                        <select id="price">
+                            <option value="">Any budget</option>
+                            <option>Under ₹10,000</option>
+                            <option>₹10,000 - ₹20,000</option>
+                            <option>₹20,000 - ₹30,000</option>
+                            <option>Above ₹30,000</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary filter-btn">
+                        Search Homes
+                    </button>
+
+                </form>
+
+                <div class="listing-toolbar" id="property-list">
+                    <div>
+                        <h2>Available properties</h2>
+                        <p>Discover spaces for your next chapter.</p>
+                    </div>
+
+                    <div class="sort-field">
+                        <label for="sort">Sort by:</label>
+                        <select id="sort">
+                            <option>Recommended</option>
+                            <option>Lowest Rent</option>
+                            <option>Highest Rent</option>
+                            <option>Newest First</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- PROPERTY GRID -->
+                <div class="properties-grid">
+
+                    <!-- PROPERTY 1 -->
+                    <article class="property-card">
+                        <div class="property-image">
+                            <img
+                                src="./image/Modern independent rental house.jpg"
+                                alt="Modern independent rental house">
+
+                            <span class="property-tag">Featured</span>
+                        </div>
+
+                        <div class="property-info">
+                            <p class="property-type">INDEPENDENT HOUSE</p>
+                            <h3>Modern Family House</h3>
+                            <p class="property-location">⌖ Patna, Bihar</p>
+
+                            <div class="property-features">
+                                <span>🛏 3 Beds</span>
+                                <span>🚿 2 Baths</span>
+                                <span>▱ 3,5000 sq.ft.</span>
+                            </div>
+
+                            <div class="property-bottom">
+                                <p><strong>₹25,000</strong><span>/month</span></p>
+                                <a href="contact.html" class="view-btn">
+                                    Enquire Now
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- PROPERTY 2 -->
+                    <article class="property-card">
+                        <div class="property-image">
+                            <img
+                                src="./image/Elegant apartment with modern interiors.jpg"
+                                alt="Elegant apartment with modern interiors">
+
+                            <span class="property-tag">Popular</span>
+                        </div>
+
+                        <div class="property-info">
+                            <p class="property-type">APARTMENT</p>
+                            <h3>Elegant City Apartment</h3>
+                            <p class="property-location">⌖ Kolkata</p>
+
+                            <div class="property-features">
+                                <span>🛏 2 Beds</span>
+                                <span>🚿 2 Baths</span>
+                                <span>▱ 3,0000 sq.ft.</span>
+                            </div>
+
+                            <div class="property-bottom">
+                                <p><strong>₹14,000</strong><span>/month</span></p>
+                                <a href="contact.html" class="view-btn">
+                                    Enquire Now
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- PROPERTY 3 -->
+                    <article class="property-card">
+                        <div class="property-image">
+                            <img
+                                src="./image/Spacious premium residential house.jpg"
+                                alt="Spacious premium residential house">
+
+                            <span class="property-tag">New Listing</span>
+                        </div>
+
+                        <div class="property-info">
+                            <p class="property-type">PREMIUM VILLA</p>
+                            <h3>Peaceful Garden Villa</h3>
+                            <p class="property-location">⌖ Delhi</p>
+
+                            <div class="property-features">
+                                <span>🛏 4 Beds</span>
+                                <span>🚿 3 Baths</span>
+                                <span>▱ 2,000 sq.ft.</span>
+                            </div>
+
+                            <div class="property-bottom">
+                                <p><strong>₹25,000</strong><span>/month</span></p>
+                                <a href="contact.html" class="view-btn">
+                                    Enquire Now
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- PROPERTY 4 -->
+                    <article class="property-card">
+                        <div class="property-image">
+                            <img
+                                src="./image/Bright and comfortable rental home.jpg"
+                                alt="Bright and comfortable rental home">
+
+                            <span class="property-tag">Comfort Living</span>
+                        </div>
+
+                        <div class="property-info">
+                            <p class="property-type">FAMILY APARTMENT</p>
+                            <h3>Bright Comfort Home</h3>
+                            <p class="property-location">⌖ Patna </p>
+
+                            <div class="property-features">
+                                <span>🛏 2 Beds</span>
+                                <span>🚿 1 Bath</span>
+                                <span>▱ 950 sq.ft.</span>
+                            </div>
+
+                            <div class="property-bottom">
+                                <p><strong>₹11,000</strong><span>/month</span></p>
+                                <a href="contact.html" class="view-btn">
+                                    Enquire Now
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- PROPERTY 5 -->
+                    <article class="property-card">
+                        <div class="property-image">
+                            <img
+                                src="./image/Stylish modern apartment interior.jpg"
+                                alt="Stylish modern apartment interior">
+
+                            <span class="property-tag">Value Pick</span>
+                        </div>
+
+                        <div class="property-info">
+                            <p class="property-type">STUDIO APARTMENT</p>
+                            <h3>Minimal Studio Space</h3>
+                            <p class="property-location">⌖ Kolkata</p>
+
+                            <div class="property-features">
+                                <span>🛏 1 Bed</span>
+                                <span>🚿 1 Bath</span>
+                                <span>▱ 600 sq.ft.</span>
+                            </div>
+
+                            <div class="property-bottom">
+                                <p><strong>₹8,000</strong><span>/month</span></p>
+                                <a href="contact.html" class="view-btn">
+                                    Enquire Now
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- PROPERTY 6 -->
+                    <article class="property-card">
+                        <div class="property-image">
+                            <img
+                                src="./image/Spacious contemporary residential home.jpg"
+                                alt="Spacious contemporary residential home">
+
+                            <span class="property-tag">Family Choice</span>
+                        </div>
+
+                        <div class="property-info">
+                            <p class="property-type">INDEPENDENT HOUSE</p>
+                            <h3>Spacious Living House</h3>
+                            <p class="property-location">⌖ Delhi</p>
+
+                            <div class="property-features">
+                                <span>🛏 3 Beds</span>
+                                <span>🚿 2 Baths</span>
+                                <span>▱ 1,400 sq.ft.</span>
+                            </div>
+
+                            <div class="property-bottom">
+                                <p><strong>₹16,000</strong><span>/month</span></p>
+                                <a href="contact.html" class="view-btn">
+                                    Enquire Now
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+                <!-- BOTTOM CTA -->
+                <div class="property-help">
+                    <div>
+                        <h3>Still looking for the right home?</h3>
+                        <p>Tell us what you need and get in touch with our team.</p>
+                    </div>
+
+                    <a href="contact.html" class="btn btn-primary">
+                        Contact Us →
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid">
+
+            <div class="footer-about">
+                <a href="index.html" class="logo footer-logo">
+                    Rent<span>Ease</span><small>.</small>
+                </a>
+
+                <p>
+                    Discover rental spaces that match your lifestyle.
+                    Your next home starts with RentEase.
+                </p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="properties.html">Properties</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div>
+                <h3>Property Types</h3>
+                <a href="#property-list">Apartments</a>
+                <a href="#property-list">Family Houses</a>
+                <a href="#property-list">Villas</a>
+                <a href="#property-list">Studio Homes</a>
+            </div>
+
+            <div>
+                <h3>Need Help?</h3>
+                <p>Patna, Bihar, India</p>
+                <p>We're here to help you find your next home.</p>
+                <a href="contact.html">Get in touch →</a>
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom">
+            <p>© 2026 RentEase. All rights reserved.</p>
+            <p>Made for better living.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

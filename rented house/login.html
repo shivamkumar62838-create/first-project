@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | RentEase</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+
+<header class="header">
+    <nav class="navbar container">
+        <a href="index.html" class="logo">
+            Rent<span>Ease</span><span class="logo-dot">.</span>
+        </a>
+
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="menu-icon" aria-label="Toggle navigation">
+            <span></span><span></span><span></span>
+        </label>
+
+        <div class="nav-menu">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="properties.html" class="nav-link">Properties</a>
+            <a href="about.html" class="nav-link">About Us</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+            <div class="nav-buttons">
+                <a href="signup.html" class="btn btn-primary">Create Account</a>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main class="auth-section">
+    <div class="auth-container">
+
+        <section class="auth-visual">
+            <span class="auth-badge">WELCOME BACK</span>
+            <h1>Your next chapter starts with a place called home.</h1>
+            <p>
+                Sign in to continue exploring rental homes and managing
+                your property search with RentEase.
+            </p>
+
+            <div class="auth-visual-image">
+                <img
+                    src="./image/Beautiful modern living room.jpg"
+                    alt="Beautiful modern living room"
+                >
+            </div>
+
+            <div class="auth-visual-footer">
+                <span class="visual-dot"></span>
+                Find a place that feels like home.
+            </div>
+        </section>
+
+        <section class="auth-form-panel">
+            <div class="auth-form-wrapper">
+                <a href="index.html" class="auth-mobile-logo logo">
+                    Rent<span>Ease</span><span class="logo-dot">.</span>
+                </a>
+
+                <span class="eyebrow">YOUR RENT EASE ACCOUNT</span>
+                <h2>Welcome Back!</h2>
+                <p class="auth-subtitle">Enter your details to sign in.</p>
+
+                <form action="#" method="post" class="auth-form">
+                    <div class="form-group">
+                        <label for="login-email">Email Address</label>
+                        <input
+                            type="email"
+                            id="login-email"
+                            name="email"
+                            placeholder="you@example.com"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <div class="label-row">
+                            <label for="login-password">Password</label>
+                            <a href="contact.html">Forgot password?</a>
+                        </div>
+
+                        <input
+                            type="password"
+                            id="login-password"
+                            name="password"
+                            placeholder="Enter your password"
+                            autocomplete="current-password"
+                            minlength="8"
+                            required
+                        >
+                    </div>
+
+                    <label class="remember-row">
+                        <input type="checkbox" name="remember">
+                        <span>Remember me</span>
+                    </label>
+
+                    <button type="submit" class="btn btn-primary auth-submit">
+                        Sign In <span>→</span>
+                    </button>
+                </form>
+
+                <div class="auth-divider">
+                    <span>OR</span>
+                </div>
+
+                <p class="auth-switch">
+                    Don't have an account?
+                    <a href="signup.html">Create an account</a>
+                </p>
+
+                <p class="auth-terms">
+                    By continuing, you agree to our website's terms and
+                    privacy practices.
+                </p>
+            </div>
+        </section>
+
+    </div>
+</main>
+
+<footer class="auth-footer">
+    <p>© 2026 RentEase. All rights reserved.</p>
+    <a href="contact.html">Need help?</a>
+</footer>
+
+</body>
+</html>
